@@ -8,4 +8,3 @@
 | 手 | て | hand, arm | 2026-12-04 |
 | 穴 | あな | hole, opening, orifice, perforation | 2026-12-04 |
 | 中 | なか | medium (size), average (grade, level, etc.), middle | 2026-12-04 |
-| 山 | やま | mountain | 2026-12-04 |
