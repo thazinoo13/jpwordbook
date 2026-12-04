@@ -5,4 +5,6 @@
 
 | 単語  | 読み方  | 意味  | 登録日  |
 | :--- | :--- | :--- | :--- |
-| 元気 | げんき | lively | 2026-12-04 |
+| 手 | て | hand, arm | 2026-12-04 |
+| 穴 | あな | hole, opening, orifice, perforation | 2026-12-04 |
+| 中 | なか | medium (size), average (grade, level, etc.), middle | 2026-12-04 |
