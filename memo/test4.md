@@ -7,3 +7,6 @@
 | :--- | :--- | :--- | :--- |
 | 中 | なか | inside | 2026-12-04 |
 | むかし | むかし | the old days, the past, former times, a long time ago | 2026-12-11 |
+| ごはん | ごはん | cooked rice | 2026-12-11 |
+| おむすび | おむすび | onigiri, rice ball | 2026-12-11 |
+| 手 | て | hand, arm | 2026-12-11 |
